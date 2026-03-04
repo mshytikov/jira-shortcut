@@ -1,7 +1,7 @@
 jira-shortcut
 =============
 
-Chrome extension. https://chrome.google.com/webstore/detail/jira-shortcut/kjofpimpbjninggehnclcgkgniacejha
+Chrome extension. https://chromewebstore.google.com/detail/jira-shortcut/kjofpimpbjninggehnclcgkgniacejha
 
 ### build ##
 To build the extension use:
